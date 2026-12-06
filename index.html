@@ -219,7 +219,11 @@
     -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
     -webkit-mask-composite:xor;mask-composite:exclude;
     opacity:0;transition:opacity .35s;
+    /* 装饰性描边只负责显示，绝不能拦截点击 / 触摸 */
+    pointer-events:none;
   }
+  /* 保证卡片里的按钮、链接永远位于装饰层之上 */
+  .card .btn,.card .msg-link,.card a{position:relative;z-index:2}
   .card:hover{transform:translateY(-8px);box-shadow:var(--shadow)}
   .card:hover::before{opacity:1}
 
@@ -273,6 +277,8 @@
 
   /* ============ 推荐 & 更多 卡片 ============ */
   .rec-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+  /* 「更多精彩」有 4 张卡片，按四列排布，避免卡片被拉得过宽 */
+  #formore .rec-grid{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
   .rec{display:flex;flex-direction:column}
   .rec .img-wrap{position:relative;aspect-ratio:16/10;overflow:hidden;border-radius:20px 20px 0 0}
   .rec .img-wrap img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
@@ -640,7 +646,6 @@
               <a class="btn" href="https://zhouhangshan.github.io/WCA" target="_blank" rel="noopener">了解更多 <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
             </div>
           </div>
-          <div class="rec-grid">
           <div class="card rec reveal">
             <div class="img-wrap"><span class="tag">🧩 2026.11.29</span><img src="https://t.tutu.to/img/cLEA" alt="1000373160.png" loading="lazy" /></div>
             <div class="body"><h3>起源小说网</h3><p>朋友、同学写的小说哦！</p>
