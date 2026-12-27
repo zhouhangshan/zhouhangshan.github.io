@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>神农大战绿豆</title>
+
+  <!-- 方式一：meta 刷新（无 JS 也能跳） -->
+  <meta http-equiv="refresh" content="0; url=https://hzou.fucku.top/wly/game">
+
+  <!-- 防止搜索引擎收录该中转页 -->
+  <meta name="robots" content="noindex, nofollow">
+
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      background: #111;
+      color: #eee;
+      font-family: system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif;
+    }
+    .wrap {
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      text-align: center;
+    }
+    .spinner {
+      width: 34px;
+      height: 34px;
+      border: 3px solid rgba(255,255,255,.2);
+      border-top-color: #4da3ff;
+      border-radius: 50%;
+      animation: spin .8s linear infinite;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    p { margin: 0; font-size: 15px; opacity: .85; }
+    a { color: #4da3ff; word-break: break-all; }
+  </style>
+</head>
+<body>
+  <script>
+    // 方式二：JS 跳转（用 replace，避免用户点“返回”又回到中转页）
+    window.location.replace("https://hzou.fucku.top/wly/game");
+  </script>
+
+  <noscript>
+    <!-- 极少数禁用 JS 且不支持 meta refresh 的环境 -->
+    <meta http-equiv="refresh" content="0; url=https://hzou.fucku.top/wly/game">
+  </noscript>
+</body>
+</html>
